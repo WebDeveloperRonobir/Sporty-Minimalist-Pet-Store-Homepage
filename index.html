@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Woof Groove</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-dark-grey: #606060;
+            --color-light-grey: #e0e0e0;
+            --color-white: #ffffff;
+        }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--color-dark-grey);
+            color: var(--color-light-grey);
+        }
+        /* Style for the hamburger icon */
+        .hamburger-icon {
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            width: 24px;
+            height: 20px;
+        }
+        .hamburger-icon span {
+            display: block;
+            height: 2px;
+            width: 100%;
+            background: white;
+            transition: all 0.3s ease-in-out;
+        }
+        /* Transform the hamburger icon into an X */
+        .hamburger-icon.open span:nth-child(1) {
+            transform: rotate(45deg) translate(5px, 5px);
+        }
+        .hamburger-icon.open span:nth-child(2) {
+            opacity: 0;
+        }
+        .hamburger-icon.open span:nth-child(3) {
+            transform: rotate(-45deg) translate(5px, -5px);
+        }
+    </style>
+</head>
+<body class="bg-[#606060] text-[#e0e0e0]">
+
+    <!-- Header -->
+    <header class="fixed top-0 left-0 right-0 z-50 p-4 bg-white/5 backdrop-blur-sm">
+        <nav class="container mx-auto flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold text-white">Woof Groove</a>
+            
+            <!-- Desktop Navigation -->
+            <div class="hidden md:flex space-x-6">
+                <a href="#hero" class="text-white hover:text-[#e0e0e0] transition-colors">Home</a>
+                <a href="#story" class="text-white hover:text-[#e0e0e0] transition-colors">Our Story</a>
+                <a href="#features" class="text-white hover:text-[#e0e0e0] transition-colors">Features</a>
+                <a href="#testimonials" class="text-white hover:text-[#e0e0e0] transition-colors">Testimonials</a>
+                <a href="#cta" class="text-white hover:text-[#e0e0e0] transition-colors">Shop Now</a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <div class="md:hidden">
+                <button id="mobile-menu-button" class="text-white focus:outline-none">
+                    <div class="hamburger-icon">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </button>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="md:hidden hidden bg-[#606060]/90 p-4 mt-4 rounded-lg">
+            <a href="#hero" class="block py-2 text-white hover:text-[#e0e0e0] transition-colors">Home</a>
+            <a href="#story" class="block py-2 text-white hover:text-[#e0e0e0] transition-colors">Our Story</a>
+            <a href="#features" class="block py-2 text-white hover:text-[#e0e0e0] transition-colors">Features</a>
+            <a href="#testimonials" class="block py-2 text-white hover:text-[#e0e0e0] transition-colors">Testimonials</a>
+            <a href="#cta" class="block py-2 text-white hover:text-[#e0e0e0] transition-colors">Shop Now</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Banner Section -->
+        <section id="hero" class="relative h-screen flex flex-col justify-center items-center text-center p-4">
+            <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://placehold.co/1920x1080/606060/FFFFFF?text=Lifestyle+Image+Placeholder');">
+                <div class="absolute inset-0 bg-black opacity-40"></div>
+            </div>
+            <div class="relative z-10">
+                <h1 class="text-4xl md:text-7xl font-bold text-white mb-4">Woof Groove</h1>
+                <p class="text-lg md:text-xl text-white mb-8">The freedom to run together.</p>
+                <a href="#cta" class="inline-block px-8 py-4 bg-[#606060] text-white rounded-full font-semibold hover:bg-white hover:text-[#606060] transition-colors duration-300">
+                    Shop Now
+                </a>
+            </div>
+        </section>
+
+        <!-- Brand Story Section -->
+        <section id="story" class="py-20 px-6 bg-white text-[#606060]">
+            <div class="container mx-auto grid md:grid-cols-2 gap-10 items-center">
+                <div class="p-6 rounded-lg">
+                    <h2 class="text-3xl md:text-4xl font-semibold mb-4 text-[#606060]">The Leash, Redefined.</h2>
+                    <p class="text-lg leading-relaxed">
+                        Woof Groove was born from a simple idea: to remove the friction from your adventures. Our hands-free leash is designed for the modern pet owner who moves with purpose. It’s engineered for performance, crafted for durability, and styled for life. This isn't just a leash. It's an extension of your rhythm.
+                    </p>
+                </div>
+                <div class="flex justify-center md:justify-end">
+                    <img src="https://placehold.co/600x400/606060/FFFFFF?text=Dog+and+Owner+Lifestyle+Shot" alt="Dog and owner on a trail" class="rounded-lg shadow-xl">
+                </div>
+            </div>
+        </section>
+
+        <!-- Product Highlights Section -->
+        <section id="features" class="py-20 px-6 bg-[#E0E0E0] text-[#606060]">
+            <div class="container mx-auto">
+                <h2 class="text-3xl md:text-4xl font-semibold text-center mb-12">Features Built for Life</h2>
+                <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 text-center">
+                    <!-- Feature 1 -->
+                    <div class="p-6 rounded-lg">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-[#606060] rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Ergonomic Design</h3>
+                        <p>Engineered to fit your body's natural movement, reducing strain on runs and hikes.</p>
+                    </div>
+                    <!-- Feature 2 -->
+                    <div class="p-6 rounded-lg">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-[#606060] rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M12 9v6m3-3H9" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Durable Performance</h3>
+                        <p>Made from military-grade nylon and a high-strength aluminum carabiner that stands up to every adventure.</p>
+                    </div>
+                    <!-- Feature 3 -->
+                    <div class="p-6 rounded-lg">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-[#606060] rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Visibility Matters</h3>
+                        <p>Features reflective stitching for safety on early morning or late-night outings.</p>
+                    </div>
+                    <!-- Feature 4 -->
+                    <div class="p-6 rounded-lg">
+                        <div class="w-16 h-16 mx-auto mb-4 bg-[#606060] rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="w-8 h-8 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16m-7 6h7" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-bold mb-2">Adjustable Fit</h3>
+                        <p>Easily adjust the waist strap for a comfortable, secure fit for all body types.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials Section -->
+        <section id="testimonials" class="py-20 px-6 bg-white text-[#606060]">
+            <div class="container mx-auto">
+                <h2 class="text-3xl md:text-4xl font-semibold text-center mb-12">Join the Woof Groove Pack</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div class="p-6 rounded-lg border border-[#e0e0e0]">
+                        <p class="text-lg italic mb-4">"This leash changed our daily runs. It’s so well-made and surprisingly lightweight!"</p>
+                        <p class="font-bold">- @user1</p>
+                    </div>
+                    <div class="p-6 rounded-lg border border-[#e0e0e0]">
+                        <p class="text-lg italic mb-4">"Love the sleek design. My pup and I feel so much more connected on our hikes now."</p>
+                        <p class="font-bold">- @user2</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Call-to-Action -->
+        <section id="cta" class="py-20 px-6 text-center bg-[#606060] text-white">
+            <h2 class="text-4xl md:text-5xl font-bold mb-4">Find your rhythm.</h2>
+            <p class="text-lg md:text-xl mb-8">Experience the freedom of hands-free adventures.</p>
+            <a href="#hero" class="inline-block px-8 py-4 bg-white text-[#606060] rounded-full font-semibold hover:bg-[#e0e0e0] transition-colors duration-300">
+                Buy Your Leash Today
+            </a>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-[#2a2a2a] text-white py-8">
+        <div class="container mx-auto px-6 text-center md:text-left">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+                <div>
+                    <h3 class="text-xl font-bold mb-2">Woof Groove</h3>
+                    <p class="text-sm">The freedom to run together.</p>
+                </div>
+                <div class="text-center">
+                    <a href="https://www.instagram.com/woofgroove/" target="_blank" rel="noopener noreferrer" class="text-white hover:text-[#e0e0e0] transition-colors">
+                        <svg class="w-8 h-8 inline-block" fill="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M12 2.163c3.212 0 3.618.012 4.885.07c1.264.057 1.905.253 2.478.471.603.228 1.071.554 1.547 1.03a3.52 3.52 0 011.03 1.548c.218.573.414 1.214.471 2.478.058 1.267.07 1.672.07 4.885s-.012 3.618-.07 4.885c-.057 1.264-.253 1.905-.471 2.478a3.52 3.52 0 01-1.03 1.547c-.476.476-1.015.8-1.548 1.03-.573.218-1.214.414-2.478.471-1.267.058-1.672.07-4.885.07s-3.618-.012-4.885-.07c-1.264-.057-1.905-.253-2.478-.471a3.52 3.52 0 01-1.547-1.03c-.476-.476-.8-1.015-1.03-1.548-.218-.573-.414-1.214-.471-2.478-.058-1.267-.07-1.672-.07-4.885s.012-3.618.07-4.885c.057-1.264.253-1.905.471-2.478a3.52 3.52 0 011.03-1.547c.476-.476.8-1.015 1.03-1.548.218-.573.414-1.214.471-2.478.058-1.267.07-1.672.07-4.885zM12 4.163a7.837 7.837 0 100 15.674 7.837 7.837 0 000-15.674zM12 8a4 4 0 110 8 4 4 0 010-8zM12 9.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5z"/>
+                        </svg>
+                        <span class="ml-2 align-middle">@woofgroove</span>
+                    </a>
+                </div>
+                <div class="text-sm md:text-right">
+                    <p>&copy; 2024 Woof Groove. All rights reserved.</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const hamburgerIcon = mobileMenuButton.querySelector('.hamburger-icon');
+
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            hamburgerIcon.classList.toggle('open');
+        });
+
+        // Close mobile menu when a link is clicked
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                hamburgerIcon.classList.remove('open');
+            });
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
